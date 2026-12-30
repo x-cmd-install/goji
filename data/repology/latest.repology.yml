@@ -10,3 +10,15 @@
     - kylef@aur
   licenses:
     - BSD
+- repo: vaur
+  srcname: goji
+  binname: goji
+  visiblename: goji
+  version: 0.4.0
+  origversion: 0.4.0-1
+  status: unique
+  summary: Command line JIRA client
+  maintainers:
+    - kylef@aur
+  licenses:
+    - BSD
